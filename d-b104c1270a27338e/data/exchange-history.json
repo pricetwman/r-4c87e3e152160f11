@@ -603,8 +603,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 33.099,
-      "checkedAt": "2026-12-19T00:03:20.599Z",
+      "rate": 33.098,
+      "checkedAt": "2026-12-19T23:29:21.108Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/USD/TWD"
     }
@@ -1207,8 +1207,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.20472,
-      "checkedAt": "2026-12-19T00:03:33.198Z",
+      "rate": 0.20473,
+      "checkedAt": "2026-12-19T23:29:21.556Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/JPY/TWD"
     }
@@ -1811,8 +1811,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 4.2219,
-      "checkedAt": "2026-12-19T00:03:55.015Z",
+      "rate": 4.2218,
+      "checkedAt": "2026-12-19T23:29:22.041Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/HKD/TWD"
     }
@@ -2415,8 +2415,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 25.426,
-      "checkedAt": "2026-12-19T00:04:11.473Z",
+      "rate": 25.427,
+      "checkedAt": "2026-12-19T23:29:22.475Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/SGD/TWD"
     }
@@ -3019,8 +3019,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 4.9389,
-      "checkedAt": "2026-12-19T00:04:13.797Z",
+      "rate": 4.9392,
+      "checkedAt": "2026-12-19T23:29:23.148Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/CNY/TWD"
     }
@@ -3623,8 +3623,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 21.316,
-      "checkedAt": "2026-12-19T00:04:18.854Z",
+      "rate": 21.329,
+      "checkedAt": "2026-12-19T23:29:23.628Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/AUD/TWD"
     }
@@ -4227,8 +4227,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.024603,
-      "checkedAt": "2026-12-19T00:04:26.127Z",
+      "rate": 0.024613,
+      "checkedAt": "2026-12-19T23:29:24.073Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/KRW/TWD"
     }
@@ -4831,8 +4831,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.97012,
-      "checkedAt": "2026-12-19T00:04:48.222Z",
+      "rate": 0.96959,
+      "checkedAt": "2026-12-19T23:29:24.530Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/THB/TWD"
     }
@@ -5435,8 +5435,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 7.916,
-      "checkedAt": "2026-12-19T00:04:57.134Z",
+      "rate": 7.915,
+      "checkedAt": "2026-12-19T23:29:24.966Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/MYR/TWD"
     }
@@ -6039,8 +6039,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 22.919,
-      "checkedAt": "2026-12-19T00:04:58.369Z",
+      "rate": 22.921,
+      "checkedAt": "2026-12-19T23:29:25.407Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/CAD/TWD"
     }
@@ -6643,8 +6643,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 42.351,
-      "checkedAt": "2026-12-19T00:04:59.410Z",
+      "rate": 42.357,
+      "checkedAt": "2026-12-19T23:29:25.884Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/GBP/TWD"
     }
@@ -7247,8 +7247,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 35.451,
-      "checkedAt": "2026-12-19T00:05:02.126Z",
+      "rate": 35.452,
+      "checkedAt": "2026-12-19T23:29:26.520Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/EUR/TWD"
     }
@@ -7851,8 +7851,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 9.0125,
-      "checkedAt": "2026-12-19T00:05:17.758Z",
+      "rate": 9.0124,
+      "checkedAt": "2026-12-19T23:29:26.976Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/AED/TWD"
     }
@@ -8455,8 +8455,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.0012694,
-      "checkedAt": "2026-12-19T00:05:23.024Z",
+      "rate": 0.0012695,
+      "checkedAt": "2026-12-19T23:29:27.622Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/VND/TWD"
     }
@@ -9059,8 +9059,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.35898,
-      "checkedAt": "2026-12-19T00:05:30.260Z",
+      "rate": 0.35893,
+      "checkedAt": "2026-12-19T23:29:28.110Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/INR/TWD"
     }
@@ -9656,8 +9656,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.64459,
-      "checkedAt": "2026-12-19T00:05:32.283Z",
+      "rate": 0.64443,
+      "checkedAt": "2026-12-19T23:29:28.575Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/TRY/TWD"
     }
@@ -10254,7 +10254,7 @@
     {
       "date": "2026-12-19",
       "rate": 0.51604,
-      "checkedAt": "2026-12-19T00:05:34.237Z",
+      "checkedAt": "2026-12-19T23:29:29.048Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/PHP/TWD"
     }
@@ -10850,8 +10850,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 17.6955,
-      "checkedAt": "2026-12-19T00:05:40.100Z",
+      "rate": 17.7018,
+      "checkedAt": "2026-12-19T23:29:29.715Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/NZD/TWD"
     }
@@ -11447,8 +11447,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 38.112,
-      "checkedAt": "2026-12-19T00:05:52.150Z",
+      "rate": 38.116,
+      "checkedAt": "2026-12-19T23:29:30.168Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/CHF/TWD"
     }
@@ -12044,8 +12044,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 0.61138,
-      "checkedAt": "2026-12-19T00:05:52.664Z",
+      "rate": 0.61137,
+      "checkedAt": "2026-12-19T23:29:30.647Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/EGP/TWD"
     }
@@ -12641,8 +12641,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 5.7997,
-      "checkedAt": "2026-12-19T00:05:53.910Z",
+      "rate": 5.8032,
+      "checkedAt": "2026-12-19T23:29:31.113Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/BRL/TWD"
     }
@@ -13238,8 +13238,8 @@
     },
     {
       "date": "2026-12-19",
-      "rate": 1.6587,
-      "checkedAt": "2026-12-19T00:05:54.632Z",
+      "rate": 1.6574,
+      "checkedAt": "2026-12-19T23:29:31.750Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/MXN/TWD"
     }
