@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29",
-  "checkedAt": "2026-12-30T01:40:44.674Z",
-  "lastAttemptAt": "2026-12-30T01:40:54.479Z",
+  "updated": "2026-12-30",
+  "checkedAt": "2026-12-31T01:24:56.396Z",
+  "lastAttemptAt": "2026-12-31T01:25:05.556Z",
   "demo": false,
   "base": "TWD",
   "source": "frankfurter",
@@ -10,235 +10,235 @@
   "notice": "Frankfurter 彙整央行每日參考匯率；1 單位外幣折合新台幣，非銀行現鈔或信用卡成交匯率。",
   "rates": {
     "TWD": 1,
-    "USD": 33.042,
-    "JPY": 0.20307,
-    "HKD": 4.2126,
-    "SGD": 25.409,
-    "CNY": 4.9493,
-    "AUD": 21.499,
-    "KRW": 0.024752,
-    "THB": 0.9714,
-    "MYR": 7.9369,
-    "CAD": 22.996,
-    "GBP": 42.222,
-    "EUR": 35.27,
-    "AED": 8.9972,
-    "VND": 0.0012715,
-    "INR": 0.35367,
-    "TRY": 0.63966,
-    "PHP": 0.51372,
-    "NZD": 17.7661,
-    "CHF": 38.187,
-    "EGP": 0.61348,
-    "BRL": 5.8221,
-    "MXN": 1.6601
+    "USD": 33.044,
+    "JPY": 0.20311,
+    "HKD": 4.2122,
+    "SGD": 25.408,
+    "CNY": 4.9555,
+    "AUD": 21.469,
+    "KRW": 0.024783,
+    "THB": 0.97222,
+    "MYR": 7.9406,
+    "CAD": 22.953,
+    "GBP": 42.137,
+    "EUR": 35.166,
+    "AED": 8.9977,
+    "VND": 0.0012716,
+    "INR": 0.35339,
+    "TRY": 0.63928,
+    "PHP": 0.51409,
+    "NZD": 17.7409,
+    "CHF": 38.114,
+    "EGP": 0.61494,
+    "BRL": 5.8212,
+    "MXN": 1.6588
   },
   "records": {
     "TWD": {
       "rate": 1,
-      "date": "2026-12-30",
-      "checkedAt": "2026-12-30T01:40:54.479Z",
+      "date": "2026-12-31",
+      "checkedAt": "2026-12-31T01:25:05.556Z",
       "status": "current",
       "source": "identity",
       "sourceUrl": null
     },
     "USD": {
-      "rate": 33.042,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:44.674Z",
+      "rate": 33.044,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:56.396Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/USD/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "JPY": {
-      "rate": 0.20307,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:45.131Z",
+      "rate": 0.20311,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:56.823Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/JPY/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "HKD": {
-      "rate": 4.2126,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:45.585Z",
+      "rate": 4.2122,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:57.256Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/HKD/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "SGD": {
-      "rate": 25.409,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:46.043Z",
+      "rate": 25.408,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:57.683Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/SGD/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "CNY": {
-      "rate": 4.9493,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:46.499Z",
+      "rate": 4.9555,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:58.107Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/CNY/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "AUD": {
-      "rate": 21.499,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:46.955Z",
+      "rate": 21.469,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:58.522Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/AUD/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "KRW": {
-      "rate": 0.024752,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:47.412Z",
+      "rate": 0.024783,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:58.938Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/KRW/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "THB": {
-      "rate": 0.9714,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:47.885Z",
+      "rate": 0.97222,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:59.351Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/THB/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "MYR": {
-      "rate": 7.9369,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:48.342Z",
+      "rate": 7.9406,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:24:59.798Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/MYR/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "CAD": {
-      "rate": 22.996,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:48.794Z",
+      "rate": 22.953,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:00.201Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/CAD/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "GBP": {
-      "rate": 42.222,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:49.250Z",
+      "rate": 42.137,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:00.623Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/GBP/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "EUR": {
-      "rate": 35.27,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:49.702Z",
+      "rate": 35.166,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:01.043Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/EUR/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "AED": {
-      "rate": 8.9972,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:50.149Z",
+      "rate": 8.9977,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:01.482Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/AED/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "VND": {
-      "rate": 0.0012715,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:50.600Z",
+      "rate": 0.0012716,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:01.901Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/VND/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "INR": {
-      "rate": 0.35367,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:51.047Z",
+      "rate": 0.35339,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:02.321Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/INR/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "TRY": {
-      "rate": 0.63966,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:51.510Z",
+      "rate": 0.63928,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:02.768Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/TRY/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "PHP": {
-      "rate": 0.51372,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:51.963Z",
+      "rate": 0.51409,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:03.186Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/PHP/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "NZD": {
-      "rate": 17.7661,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:52.405Z",
+      "rate": 17.7409,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:03.605Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/NZD/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "CHF": {
-      "rate": 38.187,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:52.863Z",
+      "rate": 38.114,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:04.049Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/CHF/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "EGP": {
-      "rate": 0.61348,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:53.327Z",
+      "rate": 0.61494,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:04.475Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/EGP/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "BRL": {
-      "rate": 5.8221,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:53.774Z",
+      "rate": 5.8212,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:04.894Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/BRL/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     },
     "MXN": {
-      "rate": 1.6601,
-      "date": "2026-12-29",
-      "checkedAt": "2026-12-30T01:40:54.228Z",
+      "rate": 1.6588,
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-31T01:25:05.306Z",
       "source": "frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v2/rate/MXN/TWD",
       "status": "current",
-      "lastAttemptAt": "2026-12-30T01:40:54.479Z"
+      "lastAttemptAt": "2026-12-31T01:25:05.556Z"
     }
   }
 }
